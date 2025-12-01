@@ -1,0 +1,36 @@
+{
+  "name": "@consul-democracy/contracts",
+  "version": "1.0.0",
+  "description": "Mina zkApp Smart Contracts for CONSUL Democracy",
+  "main": "build/src/index.js",
+  "types": "build/src/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "clean": "rimraf build",
+    "lint": "eslint src --ext .ts",
+    "coverage": "jest --coverage"
+  },
+  "dependencies": {
+    "o1js": "^1.9.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "rimraf": "^5.0.7",
+    "ts-jest": "^29.1.4",
+    "typescript": "^5.4.5"
+  },
+  "keywords": [
+    "mina",
+    "zkapp",
+    "o1js",
+    "zero-knowledge"
+  ],
+  "license": "AGPL-3.0"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "consul-democracy-mina",
+  "version": "1.0.0",
+  "description": "Decentralized Citizen Participation Platform on Mina Protocol",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "frontend",
+    "indexer"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "clean": "npm run clean --workspaces",
+    "contracts:build": "npm run build -w contracts",
+    "contracts:test": "npm run test -w contracts",
+    "frontend:dev": "npm run dev -w frontend",
+    "frontend:build": "npm run build -w frontend",
+    "indexer:start": "npm run start -w indexer"
+  },
+  "keywords": [
+    "mina",
+    "zkapp",
+    "democracy",
+    "voting",
+    "zero-knowledge"
+  ],
+  "author": "CONSUL Democracy Community",
+  "license": "AGPL-3.0"
+}
